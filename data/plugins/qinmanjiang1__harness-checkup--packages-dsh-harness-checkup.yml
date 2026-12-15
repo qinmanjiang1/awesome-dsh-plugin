@@ -1,0 +1,7 @@
+url: https://github.com/qinmanjiang1/harness-checkup/tree/main/packages/dsh-harness-checkup
+name: qinmanjiang1/harness-checkup#dsh-harness-checkup
+category: usage
+tarball: https://github.com/qinmanjiang1/harness-checkup/releases/download/v0.1.0/dsh-harness-checkup-0.1.0.tgz
+description:
+  en: 'Read-only resident context tax checkup across DSH, Antigravity, Codex CLI, Claude Code, and Cursor: registers 1 skill and 2 tools (checkup_scan and checkup_dashboard) under 300 resident tokens for context estimation, duplicate/conflict/stale/broken detection, plugin overlap triage, anonymous SVG cards, and an on-demand 127.0.0.1 visual dashboard.'
+  zh: '面向 DSH、Antigravity、Codex CLI、Claude Code 与 Cursor 的只读常驻上下文税体检插件：注册 1 个技能与 2 个原生工具（checkup_scan 与 checkup_dashboard，自身常驻低于 300 token），支持常驻 token 估算、重复/冲突/过期/坏配置检测、重叠插件三分类初筛、匿名 SVG 对比卡，以及按需启停的 127.0.0.1 本地可视化面板。'
